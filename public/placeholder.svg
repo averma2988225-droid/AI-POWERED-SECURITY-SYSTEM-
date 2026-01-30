@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" fill="none">
+  <rect width="1200" height="1200" fill="#0A0F1C" rx="3"/>
+  
+  <!-- Background grid pattern -->
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-width="1" opacity="0.3"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="1200" fill="url(#grid)"/>
+  
+  <!-- Central shield -->
+  <g transform="translate(600, 600)">
+    <!-- Outer glow -->
+    <circle cx="0" cy="0" r="200" fill="url(#glow)" opacity="0.3"/>
+    
+    <!-- Shield shape -->
+    <path d="M0 -150 L-100 -50 L-100 50 C-100 120 -50 180 0 200 C50 180 100 120 100 50 L100 -50 Z" 
+          fill="url(#shieldGradient)" stroke="#00D4FF" stroke-width="3"/>
+    
+    <!-- Inner elements -->
+    <circle cx="0" cy="-50" r="25" fill="#00FF88" opacity="0.8"/>
+    <circle cx="-40" cy="20" r="15" fill="#FFD700" opacity="0.8"/>
+    <circle cx="40" cy="20" r="15" fill="#FF6B6B" opacity="0.8"/>
+    
+    <!-- Central G -->
+    <text x="0" y="10" font-family="Arial, sans-serif" font-size="80" font-weight="bold" 
+          text-anchor="middle" fill="#FFFFFF">G</text>
+  </g>
+  
+  <!-- Corner accents -->
+  <path d="M50 50 L150 50 L150 150" stroke="#00D4FF" stroke-width="3" fill="none" opacity="0.6"/>
+  <path d="M1150 50 L1050 50 L1050 150" stroke="#00D4FF" stroke-width="3" fill="none" opacity="0.6"/>
+  <path d="M50 1150 L150 1150 L150 1050" stroke="#00D4FF" stroke-width="3" fill="none" opacity="0.6"/>
+  <path d="M1150 1150 L1050 1150 L1050 1050" stroke="#00D4FF" stroke-width="3" fill="none" opacity="0.6"/>
+  
+  <!-- Title -->
+  <text x="600" y="900" font-family="Arial, sans-serif" font-size="48" font-weight="bold" 
+        text-anchor="middle" fill="#FFFFFF">G-SAFE AI</text>
+  <text x="600" y="950" font-family="Arial, sans-serif" font-size="24" 
+        text-anchor="middle" fill="#94A3B8">Guardian System</text>
+  
+  <defs>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#00D4FF" stop-opacity="0"/>
+    </radialGradient>
+    
+    <linearGradient id="shieldGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E40AF"/>
+      <stop offset="50%" stop-color="#3B82F6"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+  </defs>
+</svg>
